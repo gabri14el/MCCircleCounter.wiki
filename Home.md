@@ -3,7 +3,7 @@
 
 ## Pré requisitos
 
-Para executar o código em sua máquina, deve-se garatir que o [Python 3.5+](https://www.python.org/) e a biblioteca [opencv](https://opencv.org/) estejam instalados.
+Para executar o código em sua máquina, deve-se garatir que o [Python 3.5+](https://www.python.org/) e a biblioteca [opencv-python](https://opencv.org/) estejam instalados.
 
 
 ## Arquivos suportados
