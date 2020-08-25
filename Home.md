@@ -12,7 +12,7 @@ Deve-se ter em mente que os arquivos suportados podem variar de sistema operacio
 
 ## Modo de utilização
 
-Deve-se fazer download/clonar o [repisitório](https://github.com/gabri14el/MCCircleCounter). Após isso, deve-se ir para o diretório onde está localizada a pasta do repositório e executar o script **App.py**:
+Deve-se fazer download/clonar o [repositório](https://github.com/gabri14el/MCCircleCounter). Após isso, deve-se ir para o diretório onde está localizada a pasta do repositório e executar o script **App.py**:
 
 ```
 pyhton3 App.py
